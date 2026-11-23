@@ -1,0 +1,6 @@
+0 Me with glasses
+1 Me without glasses
+2 My phone
+3 My glasses
+4 Glass holder
+5 Empty room
